@@ -1,4 +1,4 @@
-### Hi, I’m Jiarui Gu 👋
+### Hi, I’m Jiarui Gu(Guarui) 👋
 
 Welcome to my homepage!
 
